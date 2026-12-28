@@ -9,7 +9,7 @@ description = "Rewrites of mbse-schemas models applied step by step, every decis
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "mbse-schemas>=0.38.0,<1.0",
+    "mbse-schemas>=0.47.0,<1.0",
 ]
 
 [tool.setuptools.packages.find]
